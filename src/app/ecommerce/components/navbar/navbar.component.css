@@ -1,0 +1,13 @@
+.navbar {
+  border-bottom: 3px solid #ffcc00;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin-left: 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffcc00;
+}

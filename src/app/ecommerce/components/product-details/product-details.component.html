@@ -1,0 +1,19 @@
+<div class="container mt-5" *ngIf="!loading && product">
+  <div class="row">
+    <div class="col-md-6 text-center">
+      <img [src]="product.image" class="img-fluid product-img" alt="{{ product.title }}">
+    </div>
+    <div class="col-md-6">
+      <h2>{{ product.title }}</h2>
+      <h4 class="text-primary">${{ product.price }}</h4>
+      <p>{{ product.description }}</p>
+      <p><strong>Category:</strong> {{ product.category }}</p>
+      <p><strong>Rating:</strong> {{ product.rating.rate }} ⭐ ({{ product.rating.count }} reviews)</p>
+      <button class="btn btn-success btn-lg mt-3" (click)="addToCart(product)">Add to Cart 🛒</button>
+    </div>
+  </div>
+</div>
+
+<div *ngIf="loading" class="text-center mt-5">
+  <p>Loading product details...</p>
+</div>

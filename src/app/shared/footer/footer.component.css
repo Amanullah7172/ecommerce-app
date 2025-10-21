@@ -1,0 +1,19 @@
+.footer-link {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #ffcc00;
+}
+
+.social-link {
+  font-size: 1.3rem;
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+.social-link:hover {
+  color: #ffcc00;
+}
